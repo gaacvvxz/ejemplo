@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | SPA Zahara</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="barra">
+    <a class="logo" href="index.html">SPA Zahara</a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="empresa.html">Empresa</a>
+      <a class="activo" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="contacto">
+    <h1>Contáctanos</h1>
+    <p>Por favor diligencie el formulario</p>
+
+    <form action="#" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Ingresa tu email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button class="boton" type="submit">Contactar</button>
+    </form>
+  </main>
+
+  <section class="datos">
+    <div>
+      <svg viewBox="0 0 576 512" aria-hidden="true"><path d="M288 32 0 272h64v208h160V336h128v144h160V272h64L288 32z"/></svg>
+      <h3>Ubicación</h3>
+      <p>Calle 53 # 12-28<br>Medellín,<br>Colombia</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      <h3>Teléfono</h3>
+      <p>(57) 3145623589</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C22 64 0 86 0 112v16l256 192 256-192v-16c0-26-22-48-48-48H48zM0 176v224c0 26 22 48 48 48h416c26 0 48-22 48-48V176L256 368 0 176z"/></svg>
+      <h3>Email</h3>
+      <p>spazh@gmail.com</p>
+    </div>
+  </section>
+
+  <footer>SPA Zahara © 2023, Todos los derechos reservados</footer>
+
+</body>
+</html>
